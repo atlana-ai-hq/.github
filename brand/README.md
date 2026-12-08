@@ -1,6 +1,6 @@
 # Atlana brand kit
 
-SVG is the source format; PNG exports are included. The A is the organization mark. Each product keeps its own mark: atlana is the planet, moons is the moon, Constellations is the stars.
+SVG is the source format; PNG exports are included. The A is the organization mark. Each product keeps its own mark: Atlana Station is the planet, moons is the moon, Constellations is the stars.
 
 - primary-dark: white/lavender A for dark surfaces
 - primary-light: dark A for light surfaces
